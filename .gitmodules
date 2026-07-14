@@ -1,0 +1,6 @@
+[submodule "OpenAirymax"]
+	path = airymaxhub
+	url = git@atomgit.com:openairymax/airymaxhub.git
+[submodule "SpharxTools"]
+	path = spharxtools
+	url = git@atomgit.com:openairymax/spharxtools.git

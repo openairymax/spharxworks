@@ -1,0 +1,7 @@
+# 忽略所有文件和目录
+*
+# 但不忽略
+!OpenAirmax/**
+!SpharxTools/**
+!.gitmodules
+!README.md
