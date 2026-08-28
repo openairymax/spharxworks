@@ -1,6 +1,5 @@
 # SpharxWorks 项目大管理仓 .gitignore
-# 策略：非必要不追踪
-
+# 策略：非必要不追踪，子模块使用.gitmodules管理聚合。
 # 默认忽略所有
 *
 # 必要文件（白名单）
@@ -8,6 +7,5 @@
 !.gitmodules
 !README.md
 !README_zh.md
-!airymaxhub/**
-!spharxtools/**
-!sync-upstream/
+!sync-upstream/**
+!works-engineering/.gitkeep
