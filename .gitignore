@@ -10,3 +10,5 @@
 !sync-upstream/**
 !works-engineering/
 !works-engineering/.gitkeep
+# 打包台本地注记（流程 SSoT 在 airymaxhub/tools/scripts/ci/release，不入父仓）
+works-engineering/README.md
