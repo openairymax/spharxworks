@@ -5,6 +5,7 @@
 # 必要文件（白名单）
 !.gitignore
 !.gitmodules
+!.mailmap
 !README.md
 !README_zh.md
 !sync-upstream/**
